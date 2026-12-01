@@ -1,5 +1,8 @@
 # DSH 插件文档
 
+> **在线浏览**：<https://kongming-bansheng-tuan.github.io/dsh-plugin-docs/>
+> 直接打开就是排版好的页面，无需下载、无需起服务。下面列的是同一份内容的源文件。
+
 ## 目录内容
 
 ### （作者 @zixing-ming）
